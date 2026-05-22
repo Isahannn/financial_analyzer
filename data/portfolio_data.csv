@@ -1,0 +1,11 @@
+Category,Subcategory,Amount,Liquidity_Class,Description
+Asset,Real Estate,12000000,Low,Apartment in center
+Asset,Luxury Watches,2500000,Medium,Patek Philippe & Rolex
+Asset,Cash & Deposits,1500000,High,Liquidity buffer
+Debt,Mortgage,4000000,Low,Bank mortgage 12%
+Debt,Private Loan,1000000,High,Short term business loan
+Income,Business Profit,800000,High,Monthly fund management fee
+Income,Investments,200000,Medium,Dividends and interest
+Expense,Operations,300000,High,Office and team salary
+Expense,Marketing,150000,High,Client acquisition
+Expense,Taxes & Legal,100000,High,Licensing and compliance
